@@ -1,0 +1,42 @@
+{
+  "4sq": {
+    "path": "data/processed/replay_4sq_excluding_cold.pkl",
+    "size_mb": 815.2,
+    "sha256": "d71a63cd94ef224b1cd875464e956c043ab271631e41b5bfcf1095af7df3d967",
+    "train": {
+      "users": 45852,
+      "pois": 68816,
+      "checkins": 7560273
+    },
+    "val": {
+      "users": 39680,
+      "pois": 57701,
+      "checkins": 933059
+    },
+    "test": {
+      "users": 36497,
+      "pois": 51990,
+      "checkins": 897873
+    }
+  },
+  "gowalla": {
+    "path": "data/processed/replay_gowalla_excluding_cold.pkl",
+    "size_mb": 271.8,
+    "sha256": "259bb35731b940c5646c60712e1162a4e5250e785610d183fd71c784bc3218e3",
+    "train": {
+      "users": 47468,
+      "pois": 119195,
+      "checkins": 2640788
+    },
+    "val": {
+      "users": 25954,
+      "pois": 73529,
+      "checkins": 275061
+    },
+    "test": {
+      "users": 23680,
+      "pois": 65330,
+      "checkins": 216101
+    }
+  }
+}

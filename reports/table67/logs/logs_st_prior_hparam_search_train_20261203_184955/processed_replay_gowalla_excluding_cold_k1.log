@@ -1,0 +1,24 @@
+DATA_PATH=data/processed/replay_gowalla_excluding_cold.pkl
+WINDOW_SIZE=1
+WINDOW_SAMPLING=recent
+DEVICE=cuda:1 DTYPE=torch.float32
+d_model=128 heads=4 layers=2 dropout=0.1 norm_first=True
+poi_emb_dim=128 cat_emb_dim=32 user_emb_dim=256 use_cat_emb=False use_user_emb=True use_positional_encoding=True
+use_tod_slot_embedding=True tod_slot_scales=[6, 12, 24] tod_slot_emb_dim=64
+use_geo_cell_embedding=True geo_cell_sizes_m=[500, 1000, 2000] geo_cell_emb_dim=64
+poi_ecl: use=True top_k=200 force_label_strategy=replace_lowest proj_dim=128 use_mlp_proj=False temperature=0.07 normalize=True loss_weight=1.0 negative_source=topk
+classifier_token_position=first
+batch_size=1024 eval_batch_size=512 lr=0.0003 wd=5e-06
+use_st_prior_re_ranker=True candidate_k=200 time_bins=24 alpha=1.0 lambda_time=0.3 lambda_user=0.5 lambda_dist=0.5 sigma_min_km=0.5 tau_km=-1.0
+#users=47469 #pois=119196 #cats=3 (pad_idx=0)
+Building ST-Prior tables from train split ...
+ST-Prior built: tau_p75_km=10.75
+#train_samples=2640788 #val_samples=275061 #test_samples=216101
+[Epoch 1] train loss: 14.7803 (ce=10.5224 cl=4.2579 missing_label_rate=0.8502)
+[Epoch 1] val: Acc@1=0.0985 Acc@5=0.1740 Acc@10=0.1993 Acc@20=0.2225 MRR=0.1340
+New best val MRR: 0.1340, test deferred to end.
+[Epoch 2] train loss: 12.9537 (ce=7.9632 cl=4.9904 missing_label_rate=0.5605)
+[Epoch 2] val: Acc@1=0.1409 Acc@5=0.2722 Acc@10=0.3207 Acc@20=0.3653 MRR=0.2030
+New best val MRR: 0.2030, test deferred to end.
+Final test (best epoch 2, elapsed 1854.81s): Acc@1=0.1292 Acc@5=0.2546 Acc@10=0.3022 Acc@20=0.3474 MRR=0.1886
+Saved best checkpoint to /kaggle/working/CS313.R11-Data-Mining-Project/exp_scripts/results/checkpoints/st_prior_backbone_processed_replay_gowalla_excluding_cold_k1_20261203_184955.ckpt

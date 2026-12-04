@@ -1,0 +1,9 @@
+Code snapshot root: /kaggle/working/CS313.R11-Data-Mining-Project/.tmp/st_prior_reranker_hparam_search_snapshot_20261203_184955
+Training schedule:
+- tasks: 1
+- devices: cuda:['0']
+- logs_dir: /kaggle/working/CS313.R11-Data-Mining-Project/.tmp/logs_st_prior_hparam_search_train_20261203_184955
+- just_run_all_runs_together: False
+[launch 1/1 cuda:0] dataset=processed_replay_4sq_excluding_cold k=1 pid=71 log=/kaggle/working/CS313.R11-Data-Mining-Project/.tmp/logs_st_prior_hparam_search_train_20261203_184955/processed_replay_4sq_excluding_cold_k1.log
+[done cuda:0] dataset=processed_replay_4sq_excluding_cold k=1 returncode=0
+Wrote report to /kaggle/working/CS313.R11-Data-Mining-Project/exp_scripts/results/smoke_t7_4sq_20261203_215953.md
