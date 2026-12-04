@@ -1,0 +1,35 @@
+{
+  "key": "table1-CA-category-k1",
+  "dataset": "CA",
+  "variant": "category",
+  "family": "table1",
+  "window": 1,
+  "seed": 42,
+  "epochs": 100,
+  "smoke": false,
+  "scores": {
+    "base": {
+      "Acc@1": 0.1564,
+      "Acc@5": 0.3454,
+      "Acc@10": 0.4401,
+      "Acc@20": 0.52,
+      "MRR": 0.2479
+    },
+    "reranked": {
+      "Acc@1": 0.1756,
+      "Acc@5": 0.3647,
+      "Acc@10": 0.4465,
+      "Acc@20": 0.5253,
+      "MRR": 0.2658
+    },
+    "rerank_only": {
+      "Acc@1": 0.0647,
+      "Acc@5": 0.1491,
+      "Acc@10": 0.2067,
+      "Acc@20": 0.2832,
+      "MRR": 0.1163
+    }
+  },
+  "status": "complete",
+  "elapsed_seconds": 5566.87
+}

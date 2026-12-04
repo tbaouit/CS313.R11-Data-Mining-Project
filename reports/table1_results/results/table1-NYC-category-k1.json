@@ -1,0 +1,35 @@
+{
+  "key": "table1-NYC-category-k1",
+  "dataset": "NYC",
+  "variant": "category",
+  "family": "table1",
+  "window": 1,
+  "seed": 42,
+  "epochs": 100,
+  "smoke": false,
+  "scores": {
+    "base": {
+      "Acc@1": 0.2114,
+      "Acc@5": 0.5123,
+      "Acc@10": 0.6326,
+      "Acc@20": 0.724,
+      "MRR": 0.3472
+    },
+    "reranked": {
+      "Acc@1": 0.2227,
+      "Acc@5": 0.5244,
+      "Acc@10": 0.6372,
+      "Acc@20": 0.7261,
+      "MRR": 0.3565
+    },
+    "rerank_only": {
+      "Acc@1": 0.0233,
+      "Acc@5": 0.0973,
+      "Acc@10": 0.1711,
+      "Acc@20": 0.2809,
+      "MRR": 0.0756
+    }
+  },
+  "status": "complete",
+  "elapsed_seconds": 2407.76
+}

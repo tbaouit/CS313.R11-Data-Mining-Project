@@ -1,0 +1,49 @@
+{
+  "key": "reranker-NYC-no_user-k1",
+  "dataset": "NYC",
+  "variant": "no_user",
+  "family": "reranker",
+  "window": 1,
+  "seed": 42,
+  "epochs": 100,
+  "smoke": false,
+  "status": "complete",
+  "checkpoint": "st_prior_backbone_processed_NYC_excluding_cold_k1_20261119_055029.ckpt",
+  "score_terms": [
+    "time",
+    "dist",
+    "cl_sim"
+  ],
+  "best_cfg": {
+    "lambda_time": 0.9110424090929985,
+    "lambda_user": 0.0,
+    "lambda_dist": 0.40738411719255974,
+    "lambda_cl_sim": 0.5987276596415072,
+    "sigma_min_km": 1.0,
+    "tau_km": 10.733070373535156
+  },
+  "scores": {
+    "base": {
+      "Acc@1": 0.21049151421644258,
+      "Acc@5": 0.5166409521710381,
+      "Acc@10": 0.6424950407758431,
+      "Acc@20": 0.7296671809565792,
+      "MRR": 0.3480145599654469
+    },
+    "reranked": {
+      "Acc@1": 0.22790390253067017,
+      "Acc@5": 0.5253471732139587,
+      "Acc@10": 0.6415032148361206,
+      "Acc@20": 0.7264712452888489,
+      "MRR": 0.3615081310272217
+    },
+    "rerank_only": {
+      "Acc@1": 0.029975755140185356,
+      "Acc@5": 0.12717655301094055,
+      "Acc@10": 0.21258540451526642,
+      "Acc@20": 0.3353537619113922,
+      "MRR": 0.09239979088306427
+    }
+  },
+  "elapsed_seconds": 1234.52
+}

@@ -1,0 +1,35 @@
+{
+  "key": "table1-TKY-no_cl-k1",
+  "dataset": "TKY",
+  "variant": "no_cl",
+  "family": "table1",
+  "window": 1,
+  "seed": 42,
+  "epochs": 100,
+  "smoke": false,
+  "scores": {
+    "base": {
+      "Acc@1": 0.2367,
+      "Acc@5": 0.4999,
+      "Acc@10": 0.6004,
+      "Acc@20": 0.6805,
+      "MRR": 0.3565
+    },
+    "reranked": {
+      "Acc@1": 0.2473,
+      "Acc@5": 0.509,
+      "Acc@10": 0.6046,
+      "Acc@20": 0.6836,
+      "MRR": 0.3665
+    },
+    "rerank_only": {
+      "Acc@1": 0.0335,
+      "Acc@5": 0.1024,
+      "Acc@10": 0.157,
+      "Acc@20": 0.2345,
+      "MRR": 0.0803
+    }
+  },
+  "status": "complete",
+  "elapsed_seconds": 6540.11
+}

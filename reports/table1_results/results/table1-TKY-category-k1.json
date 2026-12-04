@@ -1,0 +1,35 @@
+{
+  "key": "table1-TKY-category-k1",
+  "dataset": "TKY",
+  "variant": "category",
+  "family": "table1",
+  "window": 1,
+  "seed": 42,
+  "epochs": 100,
+  "smoke": false,
+  "scores": {
+    "base": {
+      "Acc@1": 0.2391,
+      "Acc@5": 0.5038,
+      "Acc@10": 0.6064,
+      "Acc@20": 0.6827,
+      "MRR": 0.3587
+    },
+    "reranked": {
+      "Acc@1": 0.251,
+      "Acc@5": 0.5127,
+      "Acc@10": 0.6109,
+      "Acc@20": 0.6868,
+      "MRR": 0.3694
+    },
+    "rerank_only": {
+      "Acc@1": 0.0462,
+      "Acc@5": 0.1327,
+      "Acc@10": 0.1942,
+      "Acc@20": 0.2937,
+      "MRR": 0.1011
+    }
+  },
+  "status": "complete",
+  "elapsed_seconds": 7927.15
+}

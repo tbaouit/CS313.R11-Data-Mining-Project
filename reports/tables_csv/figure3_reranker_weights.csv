@@ -1,0 +1,4 @@
+﻿dataset,lambda_cl_sim,lambda_time,lambda_user,lambda_dist,sigma_min_km,tau_km
+NYC,0.9707,0.9670,0.0644,0.6361,0.50,10.73
+TKY,0.5110,0.9248,0.1652,0.0409,1.00,12.08
+CA,0.9569,0.9945,0.0036,0.0173,0.50,12.65

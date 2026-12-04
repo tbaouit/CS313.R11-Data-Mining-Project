@@ -1,0 +1,35 @@
+{
+  "key": "table1-NYC-no_cl-k1",
+  "dataset": "NYC",
+  "variant": "no_cl",
+  "family": "table1",
+  "window": 1,
+  "seed": 42,
+  "epochs": 100,
+  "smoke": false,
+  "scores": {
+    "base": {
+      "Acc@1": 0.2098,
+      "Acc@5": 0.5139,
+      "Acc@10": 0.6369,
+      "Acc@20": 0.7224,
+      "MRR": 0.3463
+    },
+    "reranked": {
+      "Acc@1": 0.2246,
+      "Acc@5": 0.5205,
+      "Acc@10": 0.6417,
+      "Acc@20": 0.7259,
+      "MRR": 0.358
+    },
+    "rerank_only": {
+      "Acc@1": 0.0365,
+      "Acc@5": 0.1487,
+      "Acc@10": 0.2452,
+      "Acc@20": 0.3746,
+      "MRR": 0.1055
+    }
+  },
+  "status": "complete",
+  "elapsed_seconds": 2029.16
+}

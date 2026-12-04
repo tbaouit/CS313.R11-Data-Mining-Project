@@ -1,0 +1,21 @@
+{
+  "key": "windows-NYC-no_user-k5",
+  "dataset": "NYC",
+  "variant": "no_user",
+  "family": "windows",
+  "window": 5,
+  "seed": 42,
+  "epochs": 100,
+  "smoke": false,
+  "scores": {
+    "base": {
+      "Acc@1": 0.1608,
+      "Acc@5": 0.4265,
+      "Acc@10": 0.5398,
+      "Acc@20": 0.6173,
+      "MRR": 0.2824
+    }
+  },
+  "status": "complete",
+  "elapsed_seconds": 3255.24
+}

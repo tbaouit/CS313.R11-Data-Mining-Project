@@ -1,0 +1,21 @@
+{
+  "key": "windows-TKY-no_user-k5",
+  "dataset": "TKY",
+  "variant": "no_user",
+  "family": "windows",
+  "window": 5,
+  "seed": 42,
+  "epochs": 100,
+  "smoke": false,
+  "scores": {
+    "base": {
+      "Acc@1": 0.1694,
+      "Acc@5": 0.4086,
+      "Acc@10": 0.5072,
+      "Acc@20": 0.5905,
+      "MRR": 0.2808
+    }
+  },
+  "status": "complete",
+  "elapsed_seconds": 10990.17
+}

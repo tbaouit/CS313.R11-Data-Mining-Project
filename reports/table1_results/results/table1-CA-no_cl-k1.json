@@ -1,0 +1,35 @@
+{
+  "key": "table1-CA-no_cl-k1",
+  "dataset": "CA",
+  "variant": "no_cl",
+  "family": "table1",
+  "window": 1,
+  "seed": 42,
+  "epochs": 100,
+  "smoke": false,
+  "scores": {
+    "base": {
+      "Acc@1": 0.1566,
+      "Acc@5": 0.3435,
+      "Acc@10": 0.4288,
+      "Acc@20": 0.5108,
+      "MRR": 0.2465
+    },
+    "reranked": {
+      "Acc@1": 0.1771,
+      "Acc@5": 0.3557,
+      "Acc@10": 0.434,
+      "Acc@20": 0.5138,
+      "MRR": 0.263
+    },
+    "rerank_only": {
+      "Acc@1": 0.0341,
+      "Acc@5": 0.1039,
+      "Acc@10": 0.153,
+      "Acc@20": 0.2226,
+      "MRR": 0.0786
+    }
+  },
+  "status": "complete",
+  "elapsed_seconds": 4696.34
+}

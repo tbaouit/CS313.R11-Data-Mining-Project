@@ -1,0 +1,49 @@
+{
+  "key": "reranker-CA-no_time-k1",
+  "dataset": "CA",
+  "variant": "no_time",
+  "family": "reranker",
+  "window": 1,
+  "seed": 42,
+  "epochs": 100,
+  "smoke": false,
+  "status": "complete",
+  "checkpoint": "st_prior_backbone_processed_CA_excluding_cold_k1_20261119_083714.ckpt",
+  "score_terms": [
+    "user",
+    "dist",
+    "cl_sim"
+  ],
+  "best_cfg": {
+    "lambda_time": 0.0,
+    "lambda_user": 0.0021309484719332916,
+    "lambda_dist": 0.005382644741501741,
+    "lambda_cl_sim": 0.9362461954110002,
+    "sigma_min_km": 1.0,
+    "tau_km": 3.161423683166504
+  },
+  "scores": {
+    "base": {
+      "Acc@1": 0.16080657459967804,
+      "Acc@5": 0.34736931288655426,
+      "Acc@10": 0.43514360755740067,
+      "Acc@20": 0.5200372786579683,
+      "MRR": 0.2527165366443226
+    },
+    "reranked": {
+      "Acc@1": 0.15962043404579163,
+      "Acc@5": 0.34770819544792175,
+      "Acc@10": 0.43616029620170593,
+      "Acc@20": 0.521647036075592,
+      "MRR": 0.2518351674079895
+    },
+    "rerank_only": {
+      "Acc@1": 0.13699907064437866,
+      "Acc@5": 0.315513014793396,
+      "Acc@10": 0.39235788583755493,
+      "Acc@20": 0.47310006618499756,
+      "MRR": 0.22553803026676178
+    }
+  },
+  "elapsed_seconds": 2267.81
+}

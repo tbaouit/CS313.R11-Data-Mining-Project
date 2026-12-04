@@ -1,0 +1,21 @@
+{
+  "key": "windows-CA-user-k1",
+  "dataset": "CA",
+  "variant": "user",
+  "family": "windows",
+  "window": 1,
+  "seed": 42,
+  "epochs": 100,
+  "smoke": false,
+  "scores": {
+    "base": {
+      "Acc@1": 0.1491,
+      "Acc@5": 0.3272,
+      "Acc@10": 0.4078,
+      "Acc@20": 0.4791,
+      "MRR": 0.2362
+    }
+  },
+  "status": "complete",
+  "elapsed_seconds": 6057.24
+}
